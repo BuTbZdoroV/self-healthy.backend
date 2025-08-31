@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="appointment-service" options="-parameters" />
+      <module name="appointment-service.main" options="-parameters" />
+      <module name="appointment-service.test" options="-parameters" />
+      <module name="telegram-service" options="-parameters" />
+      <module name="telegram-service.main" options="-parameters" />
+      <module name="telegram-service.test" options="-parameters" />
+    </option>
+  </component>
+</project>

@@ -1,0 +1,33 @@
+
+x-environment: &default-env
+  PROFILE: ${PROFILE:-dev}
+
+services:
+    client_service_db:
+      image: postgres:16
+      container_name: client_service_db
+      ports:
+        - "5432:5432"
+      environment:
+        POSTGRES_USER: butbzdorov
+        POSTGRES_PASSWORD: 102938asd
+        POSTGRES_DB: client_service_db
+      networks: [microservices-net]
+      restart: unless-stopped
+
+    telegram_service_db:
+      image: postgres:16
+      container_name: telegram_service_db
+      ports:
+        - "5433:5432"
+      environment:
+        POSTGRES_USER: butbzdorov
+        POSTGRES_PASSWORD: 102938asd
+        POSTGRES_DB: telegram_service_db
+      networks: [ microservices-net ]
+      restart: unless-stopped
+
+
+networks:
+  microservices-net:
+    driver: bridge
